@@ -1,2 +1,2 @@
 # Cloning-Queen
-A collection of automation, systems, security, and software projects.
+A repository that contains tools and projects I created and worked that demonstrate my technical skills
